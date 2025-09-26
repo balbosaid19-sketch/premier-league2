@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Premier Competition — Clone (Educational)</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#1e40af; /* deep blue */
+      --muted:#6b7280;
+      --card:#ffffff;
+      --bg:#f8fafc;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f172a}
+    .container{max-width:1200px;margin:0 auto;padding:24px}
+
+    /* Header */
+    header{background:linear-gradient(90deg,#fff 0%, #f1f5f9 100%);box-shadow:0 1px 0 rgba(2,6,23,.06)}
+    .topbar{display:flex;align-items:center;justify-content:space-between;padding:12px 24px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:46px;height:46px;border-radius:6px;background:var(--accent);display:grid;place-items:center;color:white;font-weight:700}
+    nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+    nav a{text-decoration:none;color:var(--muted);font-weight:600}
+    .cta{background:var(--accent);color:white;padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:600}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:24px;padding:36px 0;align-items:center}
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.75));padding:28px;border-radius:12px;box-shadow:0 10px 30px rgba(16,24,40,0.06)}
+    .hero h1{font-size:28px;margin:0 0 8px}
+    .hero p{margin:0;color:var(--muted)}
+    .watch-btn{display:inline-block;margin-top:14px;padding:10px 16px;border-radius:10px;background:transparent;border:2px solid var(--accent);color:var(--accent);font-weight:700;text-decoration:none}
+
+    /* Mini widgets */
+    .widgets{display:flex;flex-direction:column;gap:16px}
+    .widget{background:var(--card);padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(2,6,23,.04)}
+    .matches{display:flex;flex-direction:column;gap:12px}
+    .match{display:flex;justify-content:space-between;align-items:center}
+    .team{display:flex;gap:10px;align-items:center}
+    .badge{width:34px;height:34px;border-radius:6px;background:#eef2ff;display:grid;place-items:center;font-weight:700}
+
+    /* Grid sections */
+    .grid{display:grid;grid-template-columns:2fr 1fr;gap:24px;margin-top:24px}
+    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 26px rgba(2,6,23,.04)}
+
+    /* Table */
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:10px 8px;text-align:left;border-bottom:1px solid #eef2f6}
+    th{font-weight:700;color:var(--muted)}
+
+    footer{margin-top:40px;padding:28px 0;color:var(--muted)}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .grid{grid-template-columns:1fr}
+      nav ul{display:none}
+    }
+
+    /* Mobile nav button */
+    .menu-btn{display:none}
+    @media (max-width:900px){.menu-btn{display:inline-block}}
+  </style>
+</head>
+  <script type='text/javascript' src='//pl27628616.revenuecpmgate.com/41/e1/63/41e1633f11e73c03cbf84e6424c66c0f.js'></script>
+<body>
+  <header>
+    <div class="topbar container">
+      <div class="brand">
+        <div class="logo">PL</div>
+        <div>
+          <div style="font-weight:700">Premier Competition</div>
+          <div style="font-size:12px;color:var(--muted)">Official style demo (educational)</div>
+        </div>
+      </div>
+
+      <nav>
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        <ul id="main-nav">
+          <li><a href="https://www.effectivecpmrate.com/r3kvym9zaq?key=61fc55a9597f51cddeb3c310ce711dbc">Home</a></li>
+          <li><a href="https://www.effectivecpmrate.com/r3kvym9zaq?key=61fc55a9597f51cddeb3c310ce711dbc">Matches</a></li>
+          <li><a href="https://www.effectivecpmrate.com/r3kvym9zaq?key=61fc55a9597f51cddeb3c310ce711dbc">Table</a></li>
+          <li><a href="https://www.effectivecpmrate.com/r3kvym9zaq?key=61fc55a9597f51cddeb3c310ce711dbc">Teams</a></li>
+          <li><a href="https://www.effectivecpmrate.com/r3kvym9zaq?key=61fc55a9597f51cddeb3c310ce711dbc">News</a></li>
+          <li><a class="cta" href="https://www.effectivecpmrate.com/r3kvym9zaq?key=61fc55a9597f51cddeb3c310ce711dbc">Subscribe</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="container">
+      <div class="hero">
+        <div class="hero-card">
+          <h1>Matchweek 7 • Must-watch fixtures</h1>
+          <p>All the fixtures, latest results and league table at a glance. This is a simplified, responsive HTML/CSS clone made for learning and prototyping.</p>
+          <a class="watch-btn" href="#">Watch highlights</a>
+        </div>
+
+        <div class="widgets">
+          <div class="widget">
+            <strong>Upcoming</strong>
+            <div class="matches" style="margin-top:10px">
+              <div class="match"><div class="team"><div class="badge">MCI</div><div>Man City</div></div><div style="color:var(--muted)">Sun 16:00</div></div>
+              <div class="match"><div class="team"><div class="badge">LIV</div><div>Liverpool</div></div><div style="color:var(--muted)">Sun 18:30</div></div>
+              <div class="match"><div class="team"><div class="badge">ARS</div><div>Arsenal</div></div><div style="color:var(--muted)">Mon 20:00</div></div>
+            </div>
+          </div>
+
+          <div class="widget">
+            <strong>Top scorers</strong>
+            <ol style="margin:10px 0 0 18px;color:var(--muted)">
+              <li>Player A — 7</li>
+              <li>Player B — 6</li>
+              <li>Player C — 5</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="grid">
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <h2 style="margin:0">Latest news</h2>
+          <a href="#" style="color:var(--muted);text-decoration:none">View all</a>
+        </div>
+
+        <div class="cards" style="margin-top:16px">
+          <article class="card">
+            <h3 style="margin:0 0 8px">Big win shakes up the top</h3>
+            <p style="margin:0;color:var(--muted);font-size:14px">Summary: A late winner changed the standings — this is placeholder content for your clone.</p>
+          </article>
+
+          <article class="card">
+            <h3 style="margin:0 0 8px">Injury updates ahead of weekend</h3>
+            <p style="margin:0;color:var(--muted);font-size:14px">Summary: Teams assess players after midweek fixtures. Replace with live content via API.</p>
+          </article>
+
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <h3 style="margin:0 0 12px">Match highlights</h3>
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <div style="flex:1;min-width:220px">
+              <div style="height:120px;border-radius:8px;background:#eef2ff;display:grid;place-items:center">Video thumbnail</div>
+            </div>
+            <div style="flex:1;min-width:220px">
+              <h4 style="margin:6px 0">Team A 2–1 Team B</h4>
+              <p style="margin:0;color:var(--muted)">A short description of the highlight. Replace with embed for real usage.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3 style="margin:0 0 12px">League Table</h3>
+          <table>
+            <thead>
+              <tr><th>Pos</th><th>Team</th><th>Pts</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Man City</td><td>20</td></tr>
+              <tr><td>2</td><td>Arsenal</td><td>18</td></tr>
+              <tr><td>3</td><td>Liverpool</td><td>16</td></tr>
+              <tr><td>4</td><td>Chelsea</td><td>15</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3 style="margin:0 0 12px">Upcoming TV</h3>
+          <p style="margin:0;color:var(--muted)">Sun • 16:00 • Sky Sports</p>
+        </div>
+      </aside>
+    </section>
+
+    <section style="margin-top:26px">
+      <div class="card">
+        <h3 style="margin:0 0 12px">Teams</h3>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <!-- Example team cards -->
+          <div style="min-width:140px;padding:10px;background:#fff;border-radius:8px;box-shadow:0 6px 18px rgba(2,6,23,.04)">
+            <div style="height:60px;background:#f1f5f9;border-radius:6px;display:grid;place-items:center">MCI</div>
+            <div style="margin-top:8px;font-weight:700">Man City</div>
+          </div>
+
+          <div style="min-width:140px;padding:10px;background:#fff;border-radius:8px;box-shadow:0 6px 18px rgba(2,6,23,.04)">
+            <div style="height:60px;background:#f1f5f9;border-radius:6px;display:grid;place-items:center">LIV</div>
+            <div style="margin-top:8px;font-weight:700">Liverpool</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+      <div>
+        <div style="font-weight:700">Premier Competition</div>
+        <div style="font-size:13px;color:var(--muted)">© 2025 — Demo clone for learning only</div>
+      </div>
+      <div style="display:flex;gap:12px;align-items:center">
+        <input type="email" placeholder="Your email" style="padding:8px;border-radius:8px;border:1px solid #e6eef8" />
+        <button class="cta" style="padding:8px 12px">Subscribe</button>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu(){
+      const nav=document.getElementById('main-nav');
+      if(nav.style.display==='flex')nav.style.display='none';else nav.style.display='flex';
+      nav.style.flexDirection='column';
+      nav.style.gap='12px';
+    }
+  </script>
+</body>
+</html>
